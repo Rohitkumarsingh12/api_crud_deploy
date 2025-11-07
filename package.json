@@ -2,9 +2,9 @@
   "name": "apidevlopment",
   "version": "1.0.0",
   "description": "",
-  "main": "indexx.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node indexx.js",
+    "start": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

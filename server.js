@@ -35,6 +35,6 @@ app.delete('/student/:id', (request, response) => {
     response.status(200).json(id);
 })
 
-app.listen(1000, () => {
-    console.log("/server is running 1000");
+app.listen(3000, () => {
+    console.log("/server is running 3000");
 })
